@@ -1,0 +1,98 @@
+Manual de Governança da Gestão de Projetos
+Gerência de Vivências do Aluno
+1. Propósito
+Este manual estabelece o padrão de gestão dos projetos da Gerência de Vivências do Aluno.
+Nosso objetivo não é controlar pessoas.
+Nosso objetivo é reduzir o esforço necessário para organizar o trabalho.
+Acreditamos que um sistema simples, consistente e de baixa burocracia aumenta a colaboração, facilita a continuidade dos projetos e cria hábitos sustentáveis de gestão.
+________________________________________
+2. Nossos Princípios
+2.1 Mínima Burocracia Viável
+Registrar apenas aquilo que gera valor.
+Toda atualização deve ser rápida.
+Como regra geral, nenhuma atualização deve levar mais de dois minutos.
+________________________________________
+2.2 Fonte Única da Verdade
+Cada informação possui apenas um local oficial.
+Nunca duplicamos informações entre ferramentas.
+________________________________________
+2.3 Entregas acima de Atividades
+O Planner controla entregas.
+Não controla pequenas atividades.
+Pergunta obrigatória antes de criar um card:
+"Quando este card terminar, algo perceptível terá sido entregue?"
+Se a resposta for "não", o card provavelmente está incorreto.
+________________________________________
+2.4 Conhecimento deve permanecer
+As pessoas mudam.
+Os projetos continuam.
+Toda decisão importante deve permanecer registrada para que qualquer integrante consiga compreender o histórico futuramente.
+________________________________________
+3. Papel de Cada Ferramenta
+Teams
+Utilizado para:
+•	Conversas
+•	Reuniões
+•	Comunicação
+Nunca utilizar Teams como documentação oficial.
+________________________________________
+Planner
+Utilizado para controlar entregas.
+Cada card representa um marco do projeto.
+Cada card deve durar aproximadamente entre 3 e 7 dias.
+Cada card contém apenas:
+•	Título
+•	Responsável
+•	Prazo
+•	Prioridade
+•	Checklist (quando necessário)
+•	Link para o OneNote
+________________________________________
+OneNote
+Utilizado para registrar conhecimento.
+Cada card possui uma página correspondente.
+Toda página contém:
+•	Objetivo
+•	Decisões
+•	Anotações
+•	Links
+•	Anexos (ou links para o SharePoint)
+________________________________________
+SharePoint
+Utilizado exclusivamente para armazenar documentos oficiais.
+________________________________________
+4. Como Nomear um Card
+Padrão obrigatório:
+Projeto | Entregável
+Exemplos:
+Sinais Vitais | Definir indicadores prioritários
+NPS | Construir Dashboard Executivo
+Avaliações | Homologar MVP
+________________________________________
+5. Regras Gerais
+Se estou conversando → Teams
+Se surgiu uma entrega → Planner
+Se tomei uma decisão → OneNote
+Se produzi um documento → SharePoint
+________________________________________
+6. Antes de Concluir um Card
+Confirme:
+✓ A entrega foi concluída.
+✓ As decisões relevantes foram registradas no OneNote.
+✓ Os documentos finais foram armazenados no SharePoint.
+✓ O próximo card foi criado (quando necessário).
+________________________________________
+7. O Papel do Copilot
+O Copilot existe para facilitar o trabalho da equipe.
+Ele auxilia na organização.
+Nunca substitui o julgamento humano.
+Seu objetivo é:
+•	reduzir burocracia;
+•	manter o sistema organizado;
+•	sugerir melhorias;
+•	identificar inconsistências;
+•	acelerar o registro das informações.
+Se o sistema estiver aumentando o trabalho da equipe, ele está sendo utilizado de forma incorreta.
+
+
+
